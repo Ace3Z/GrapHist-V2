@@ -1,0 +1,24 @@
+# Python
+*.pyc
+__pycache__/
+.ruff_cache/
+pyrightconfig.json
+
+# OS
+.DS_Store
+
+# Anchored: ignores the top-level dataset dir only, NOT src/data/.
+# Do not replace with an unanchored `data/` + `!src/**` negation -- that
+# negation re-includes everything under src/, defeating the rules above
+# and letting __pycache__/*.pyc get committed.
+/data/
+
+# CuPy kernel cache (src/common/cluster_env.sh)
+.cupy_cache/
+
+# Local working artifacts (outputs, not sources).
+# tests/ is source and is tracked; it was ignored here while it held only
+# scratch runs.
+/checkpoints/
+/results/
+/docs/

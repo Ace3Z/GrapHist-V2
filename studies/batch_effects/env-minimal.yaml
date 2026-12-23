@@ -1,0 +1,50 @@
+# Kept for the record: the minimal environment the batch-effect study was first
+# written against. It was never used to produce any published number, and its
+# pins are older than and incompatible with the repository's env.yaml. The env
+# name differs deliberately so creating it cannot overwrite `graphist`.
+name: graphist-batch-effects-legacy
+channels:
+  - pytorch
+  - nvidia
+  - pyg
+  - conda-forge
+dependencies:
+  - python=3.10
+  # Core ML
+  - pytorch=2.2.2
+  - pytorch-cuda=11.8
+  - torchaudio=2.2.2
+  - torchvision=0.17.2
+  - pyg=2.5.2
+  # Scientific
+  - numpy=1.26.*
+  - scipy
+  - pandas
+  - scikit-learn
+  - scikit-image
+  # Visualization
+  - matplotlib
+  - seaborn
+  # Data / IO
+  - h5py
+  - tifffile
+  - openslide-python
+  - pillow
+  - pyyaml
+  # Utilities
+  - tqdm
+  - joblib
+  - ipdb
+  - pip
+  - pip:
+      - wandb
+      - fire
+      - stardist
+      - csbdeep
+      - lifelines
+      - opencv-contrib-python-headless
+      - hydra-core
+      - omegaconf
+      - tensorboardx
+      - cupy-cuda12x
+      - "tensorflow[and-cuda]"
